@@ -1,0 +1,14 @@
+C:\Users\KissM\source\repos\LolApi\LolApi\bin\Debug\net8.0\LolApi.exe
+C:\Users\KissM\source\repos\LolApi\LolApi\bin\Debug\net8.0\LolApi.deps.json
+C:\Users\KissM\source\repos\LolApi\LolApi\bin\Debug\net8.0\LolApi.runtimeconfig.json
+C:\Users\KissM\source\repos\LolApi\LolApi\bin\Debug\net8.0\LolApi.dll
+C:\Users\KissM\source\repos\LolApi\LolApi\bin\Debug\net8.0\LolApi.pdb
+C:\Users\KissM\source\repos\LolApi\LolApi\obj\Debug\net8.0\LolApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KissM\source\repos\LolApi\LolApi\obj\Debug\net8.0\LolApi.AssemblyInfoInputs.cache
+C:\Users\KissM\source\repos\LolApi\LolApi\obj\Debug\net8.0\LolApi.AssemblyInfo.cs
+C:\Users\KissM\source\repos\LolApi\LolApi\obj\Debug\net8.0\LolApi.csproj.CoreCompileInputs.cache
+C:\Users\KissM\source\repos\LolApi\LolApi\obj\Debug\net8.0\LolApi.dll
+C:\Users\KissM\source\repos\LolApi\LolApi\obj\Debug\net8.0\refint\LolApi.dll
+C:\Users\KissM\source\repos\LolApi\LolApi\obj\Debug\net8.0\LolApi.pdb
+C:\Users\KissM\source\repos\LolApi\LolApi\obj\Debug\net8.0\LolApi.genruntimeconfig.cache
+C:\Users\KissM\source\repos\LolApi\LolApi\obj\Debug\net8.0\ref\LolApi.dll
